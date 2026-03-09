@@ -18,7 +18,8 @@ I'm excited to deepen my knowledge in **Framework-Based Software Design and Deve
 - Collaborating effectively in team environments
 
 ## 🎨 Profile Picture
-![WU QI - Software Engineering Student](./profile.jpg)
+![IMG_1532](https://github.com/user-attachments/assets/c0ca6e98-392b-4ee9-9c98-4ad0272a9fc0)
+
 
 ## 🌟 Fun Fact
 I love exploring new technologies and pushing the boundaries of what's possible in software development. I believe in the power of collaborative learning and enjoy mentoring others on their coding journey!
